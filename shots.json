@@ -1,0 +1,6 @@
+[
+  { "name": "1-title.jpg", "query": "?shot=start&seed=1", "shows": "title over the sunset garden" },
+  { "name": "2-day.jpg", "query": "?shot=day&seed=1", "shows": "midday beds at five growth stages, watering can in hand, seed and harvest inventory, season calendar" },
+  { "name": "3-night.jpg", "query": "?shot=night&seed=1", "shows": "night, lantern glow, snails with trails, moon" },
+  { "name": "4-end.jpg", "query": "?shot=end&seed=1", "shows": "Harvest Festival end screen with stats" }
+]
