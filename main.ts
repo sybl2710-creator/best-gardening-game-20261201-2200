@@ -36,7 +36,7 @@ const caps = {
 try {
   const dossier = buildDossier(out, caps);
   writeFileSync(join(out, 'dossier.json'), dossier);
-  const parsed = JSON.parse(dossier.toString('utf8'));
+  const parsed = JSON.parse(Buffer.from(dossier).toString('utf8'));
   const files = parsed.game?.files ?? parsed.game?.entries ?? [];
   console.log('wrote ' + join(out, 'dossier.json'));
   console.log('  game entries: ' + (Array.isArray(files) ? files.length : 'n/a'));
